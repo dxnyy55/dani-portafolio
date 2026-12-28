@@ -402,3 +402,43 @@ body {
     width: 100%;
   }
 }
+/*ADAPTACIÓN MÓVIL*/
+.navbar-toggle{display:none;background:none;border:0;cursor:pointer;padding:.6rem;flex-direction:column;gap:5px}
+.navbar-toggle span{display:block;width:26px;height:3px;background:#fff;border-radius:2px;transition:.25s}
+img{max-width:100%}
+section{scroll-margin-top:76px}
+@media (max-width:768px){
+ html{font-size:100%}
+ .navbar{padding:.8rem 1rem;flex-wrap:wrap}
+ .navbar-toggle{display:flex}
+ .navbar-links{display:none;width:100%;flex-direction:column;gap:0;padding:.6rem 0 .4rem}
+ .navbar-links.open{display:flex}
+ .navbar-links a{display:block;padding:.75rem .25rem;font-size:1rem;border-top:1px solid rgba(255,255,255,.06)}
+ .inicio{min-height:100svh;padding:6.5rem 1.25rem 3rem}
+ #inicio-title{font-size:clamp(2rem,11vw,2.8rem);line-height:1.12}
+ #inicio-subtitle{font-size:1.05rem;line-height:1.55;max-width:34ch}
+ #skills,#sobre-mi,#proyectos{padding:4rem 1rem}
+ #skills h2,#proyectos h2,.sobre-mi-texto h2{font-size:1.9rem}
+ .skills-grid{gap:.8rem}
+ .skill-card{width:calc(33.333% - .55rem);min-width:96px;padding:1.1rem .5rem}
+ .sobre-mi-contenedor{gap:1.8rem}
+ .sobre-mi-foto{min-width:0;width:min(78vw,300px)}
+ .sobre-mi-texto{min-width:0;width:100%}
+ .sobre-mi-texto p{font-size:1rem;line-height:1.7}
+ #sobre-mi>div:last-child{margin-top:3.5rem!important;padding-top:2.5rem!important}
+ #sobre-mi>div:last-child>div{grid-template-columns:1fr!important}
+ #experiencia{padding:3.5rem 1rem!important}
+ .proyectos-grid{gap:1.25rem}
+ .proyecto-card{width:100%;max-width:480px}
+ .proyecto-img-container{height:160px}
+ #contacto{padding:3rem 1rem}
+ .footer-socials{gap:1.1rem;flex-wrap:wrap}
+ .contact-line{overflow-wrap:anywhere}
+}
+@media (max-width:380px){
+ .skill-card{width:calc(50% - .4rem)}
+ #inicio-title{font-size:2rem}
+}
+@media (hover:none){
+ .skill-card:hover,.proyecto-card:hover,.social-link:hover{transform:none}
+}

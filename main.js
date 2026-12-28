@@ -140,3 +140,18 @@ if (document.readyState === 'complete') {
 } else {
   window.addEventListener('load', initHeroCanvas);
 }
+/* MENÚ MÓVIL */
+document.addEventListener("DOMContentLoaded", () => {
+  const toggle = document.querySelector(".navbar-toggle");
+  const links = document.querySelector(".navbar-links");
+  if (!toggle || !links) return;
+  toggle.addEventListener("click", () => {
+    const open = links.classList.toggle("open");
+    toggle.setAttribute("aria-expanded", String(open));
+    toggle.setAttribute("aria-label", open ? "Cerrar menú" : "Abrir menú");
+  });
+  links.querySelectorAll("a").forEach((a) => a.addEventListener("click", () => {
+    links.classList.remove("open");
+    toggle.setAttribute("aria-expanded", "false");
+  }));
+});
